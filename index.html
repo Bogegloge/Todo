@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+    <title>ToDo App</title>
+    <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+<div class="todo-app">
+    <div class="app-header">
+        <h1>Tasks</h1>
+        <div class="sub">Your day becomes easier!</div>
+    </div>
+
+    <div class="add-task-form">
+        <div class="input-wrapper">
+            <input type="text" id="taskInput" placeholder="What you ned to do? (Enter ↵)" autocomplete="off">
+        </div>
+        <button class="btn-add" id="addTaskBtn">+ Add</button>
+    </div>
+
+    <div class="action-bar">
+        <div class="filter-group">
+            <button class="filter-btn active" data-filter="all">📋 All</button>
+            <button class="filter-btn" data-filter="active">⌛ Active</button>
+            <button class="filter-btn" data-filter="completed">✅ Done</button>
+        </div>
+        <button class="btn-clear-completed" id="clearCompletedBtn">❌ Clear active tasks</button>
+    </div>
+
+    <div class="tasks-container">
+        <ul class="tasks-list" id="tasksList">
+        </ul>
+    </div>
+</div>
+<script src="./script.js"></script>
+</body>
+</html>
